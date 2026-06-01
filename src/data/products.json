@@ -1,0 +1,418 @@
+[
+  {
+    "id": "serene-sofa",
+    "title": "Диван Serene Bouclé",
+    "category": "Диваны",
+    "collection": "living-room",
+    "price": "380 000 ₽",
+    "materials": ["boucle-fabric", "solid-oak"],
+    "colors": ["Кремовый", "Серый песок"],
+    "dimensions": "Ш: 240 см, Г: 105 см, В: 72 см",
+    "description": "Низкопрофильный модульный диван округлых форм, обитый премиальной тканью букле. Прочное основание из массива дуба обеспечивает надежность, а наполнение из многослойного латекса создает эффект «сидения на облаке». Идеально подходит для просторных гостиных в стиле софт-минимализм.",
+    "images": [
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": true
+  },
+  {
+    "id": "luna-chair",
+    "title": "Кресло Luna Lounge",
+    "category": "Кресла",
+    "collection": "living-room",
+    "price": "145 000 ₽",
+    "materials": ["aniline-leather", "brushed-brass"],
+    "colors": ["Коньячный", "Глубокий черный", "Шоколадный"],
+    "dimensions": "Ш: 85 см, Г: 90 см, В: 82 см",
+    "description": "Скульптурное кресло для отдыха с эргономичным наклоном спинки. Обивка выполнена из мягчайшей анилиновой кожи, которая со временем приобретает благородный винтажный вид. Тонкий каркас из шлифованной латуни добавляет легкости и премиального блеска.",
+    "images": [
+      "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1592078615290-033ee584e267?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": true
+  },
+  {
+    "id": "terra-table",
+    "title": "Обеденный стол Terra Marble",
+    "category": "Столы",
+    "collection": "dining",
+    "price": "420 000 ₽",
+    "materials": ["carrara-marble", "solid-oak"],
+    "colors": ["Белый Каррара / Натуральный дуб", "Белый Каррара / Тонированный дуб"],
+    "dimensions": "Ш: 220 см, Г: 100 см, В: 75 см",
+    "description": "Монументальный обеденный стол со столешницей из цельного сляба итальянского мрамора Carrara толщиной 30 мм. Скругленные края и массивные конусообразные ножки из дуба создают идеальный баланс между весом камня и теплотой дерева.",
+    "images": [
+      "https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1615066390971-03e4e1c36ddf?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": true
+  },
+  {
+    "id": "stella-bed",
+    "title": "Кровать Stella",
+    "category": "Кровати",
+    "collection": "bedroom",
+    "price": "290 000 ₽",
+    "materials": ["boucle-fabric", "solid-oak"],
+    "colors": ["Сливочный", "Антрацит", "Овсяный"],
+    "dimensions": "Ш: 200 см, Д: 225 см, В (изголовья): 110 см",
+    "description": "Кровать с широким парящим изголовьем в мягкой обивке из букле. Невысокое дубовое основание создает парящий эффект, а мягкие боковые царги защищают от случайных ударов. Прочное ортопедическое основание включено в комплект.",
+    "images": [
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1505692952047-1a78307da8f2?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": true
+  },
+  {
+    "id": "aura-pendant",
+    "title": "Люстра Aura Pendant",
+    "category": "Светильники",
+    "collection": "lighting",
+    "price": "95 000 ₽",
+    "materials": ["brushed-brass"],
+    "colors": ["Матовая латунь", "Матовый черный"],
+    "dimensions": "Диаметр: 90 см, Высота подвеса: до 150 см",
+    "description": "Светодиодная люстра в виде лаконичного кольца из шлифованной латуни. Дает мягкий, направленный внутрь теплый свет, создавая интимную атмосферу над обеденным столом или в центре гостиной.",
+    "images": [
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": true
+  },
+  {
+    "id": "monolith-desk",
+    "title": "Письменный стол Monolith",
+    "category": "Столы",
+    "collection": "office",
+    "price": "240 000 ₽",
+    "materials": ["solid-oak", "aniline-leather"],
+    "colors": ["Черный дуб / Черная кожа", "Натуральный дуб / Коричневая кожа"],
+    "dimensions": "Ш: 160 см, Г: 75 см, В: 76 см",
+    "description": "Минималистичный рабочий стол со встроенной кожаной вставкой-бюваром. Ножки стола скрывают кабель-каналы для аккуратного подключения техники, а выдвижные ящики оснащены доводчиками плавного закрывания.",
+    "images": [
+      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "eisen-chair",
+    "title": "Стул обеденный Eisen",
+    "category": "Стулья",
+    "collection": "dining",
+    "price": "45 000 ₽",
+    "materials": ["boucle-fabric", "solid-oak"],
+    "colors": ["Кремовый букле", "Серый твид"],
+    "dimensions": "Ш: 56 см, Г: 58 см, В: 79 см",
+    "description": "Элегантный стул с полукруглой спинкой, переходящей в подлокотники. Обивка из букле и прочные ножки из тонированного дуба делают его идеальным спутником как для обеденного стола Terra, так и для письменного стола в кабинете.",
+    "images": [
+      "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "nordic-sideboard",
+    "title": "Комод Nordic Sideboard",
+    "category": "Комоды",
+    "collection": "living-room",
+    "price": "195 000 ₽",
+    "materials": ["solid-oak", "brushed-brass"],
+    "colors": ["Натуральный дуб", "Темный дуб"],
+    "dimensions": "Ш: 180 см, Г: 45 см, В: 70 см",
+    "description": "Комод с реечными фасадами из массива дуба, создающими красивую ритмическую игру света и тени. Оснащен латунными ручками и фурнитурой скрытого монтажа с мягким закрыванием дверей.",
+    "images": [
+      "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "nesting-tables",
+    "title": "Комплект столиков Pebble",
+    "category": "Столы",
+    "collection": "living-room",
+    "price": "85 000 ₽",
+    "materials": ["carrara-marble", "brushed-brass"],
+    "colors": ["Мрамор Carrara / Золотая латунь"],
+    "dimensions": "D: 60 см, В: 45 см / D: 45 см, В: 38 см",
+    "description": "Пара журнальных столиков органической формы, напоминающей речную гальку. Столешницы из белого мрамора Carrara установлены на изящных латунных опорах разной высоты, что позволяет задвигать один столик под другой.",
+    "images": [
+      "https://images.unsplash.com/photo-1532372320978-9b4d7a92b24d?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1581428982868-e410dd047a90?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "loft-armchair",
+    "title": "Кресло Velvet Horizon",
+    "category": "Кресла",
+    "collection": "living-room",
+    "price": "115 000 ₽",
+    "materials": ["boucle-fabric", "solid-oak"],
+    "colors": ["Хвойный зеленый", "Терракотовый", "Бежевый"],
+    "dimensions": "Ш: 78 см, Г: 85 см, В: 75 см",
+    "description": "Низкое кресло с обволакивающей спинкой-ракушкой. Обивка из фактурного текстиля делает кресло уютным, а прочные наклонные ножки из дуба отсылают к стилю mid-century modern в его современном прочтении.",
+    "images": [
+      "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1580481072645-022f9a6dbf27?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "arch-mirror",
+    "title": "Напольное зеркало Arch",
+    "category": "Зеркала",
+    "collection": "bedroom",
+    "price": "75 000 ₽",
+    "materials": ["solid-oak", "brushed-brass"],
+    "colors": ["Натуральный дуб", "Темный дуб"],
+    "dimensions": "Ш: 80 см, Г: 10 см, В: 195 см",
+    "description": "Ростовое зеркало в массивной арочной раме из дуба. Задняя сторона рамы оснащена скрытыми латунными крючками для одежды и аксессуаров, что делает зеркало практичным элементом спальни или гардеробной.",
+    "images": [
+      "https://images.unsplash.com/photo-1617103996702-96ff29b1f46d?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1615876234886-fd9a39faa97f?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "solas-wardrobe",
+    "title": "Шкаф-гардероб Solas",
+    "category": "Шкафы",
+    "collection": "bedroom",
+    "price": "340 000 ₽",
+    "materials": ["solid-oak", "brushed-brass"],
+    "colors": ["Светлый дуб", "Тонированный дуб"],
+    "dimensions": "Ш: 120 см, Г: 60 см, В: 210 см",
+    "description": "Двустворчатый платяной шкаф с фасадами из натурального шпона дуба с раскладкой «бабочка». Внутреннее наполнение включает штангу для одежды из латуни, полки и выдвижные ящики с бархатной обивкой для украшений.",
+    "images": [
+      "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1616046229478-9901c5536a45?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "somnis-nightstand",
+    "title": "Тумба прикроватная Somnis",
+    "category": "Тумбы",
+    "collection": "bedroom",
+    "price": "55 000 ₽",
+    "materials": ["solid-oak", "carrara-marble"],
+    "colors": ["Светлый дуб / Мрамор", "Темный дуб / Мрамор"],
+    "dimensions": "Ш: 50 см, Г: 40 см, В: 50 см",
+    "description": "Прикроватная тумба со столешницей из мрамора Carrara, защищающей дерево от пролитой воды или царапин. Ящик оснащен системой push-to-open для абсолютно бесшумного открытия в ночное время.",
+    "images": [
+      "https://images.unsplash.com/photo-1532372320978-9b4d7a92b24d?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1505693390324-8b62584e85e7?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "zen-credenza",
+    "title": "Сервант Zen Credenza",
+    "category": "Комоды",
+    "collection": "dining",
+    "price": "220 000 ₽",
+    "materials": ["solid-oak", "carrara-marble"],
+    "colors": ["Темный дуб", "Орех"],
+    "dimensions": "Ш: 160 см, Г: 48 см, В: 82 см",
+    "description": "Сервант для хранения посуды и столовых приборов. Столешница выполнена из белого полированного мрамора, а раздвижные фасады украшены вставками из тонированного дуба с горизонтальной фрезеровкой.",
+    "images": [
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "monaco-chair",
+    "title": "Стул кожаный Monaco",
+    "category": "Стулья",
+    "collection": "dining",
+    "price": "52 000 ₽",
+    "materials": ["aniline-leather", "solid-oak"],
+    "colors": ["Коньячная кожа / Темный дуб", "Черная кожа / Темный дуб"],
+    "dimensions": "Ш: 50 см, Г: 54 см, В: 81 см",
+    "description": "Строгий и одновременно удобный стул с сиденьем и спинкой из плотной анилиновой кожи чепрачного среза. Ножки из дуба соединены проножками для максимальной устойчивости при ежедневном использовании.",
+    "images": [
+      "https://images.unsplash.com/photo-1501501178453-e91dfc406b7d?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1581428982868-e410dd047a90?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "canto-barstool",
+    "title": "Барный стул Canto",
+    "category": "Стулья",
+    "collection": "dining",
+    "price": "48 000 ₽",
+    "materials": ["aniline-leather", "brushed-brass"],
+    "colors": ["Коричневый", "Черный"],
+    "dimensions": "Ш: 45 см, Г: 46 см, В: 92 см (высота сиденья 65 см)",
+    "description": "Полубарный стул для кухонных островов. Металлический каркас покрыт матовой латунью, а эргономичное сиденье обтянуто кожей с контрастной ручной строчкой по периметру.",
+    "images": [
+      "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1592078615290-033ee584e267?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "eiger-cabinet",
+    "title": "Витрина Eiger Glass",
+    "category": "Шкафы",
+    "collection": "dining",
+    "price": "280 000 ₽",
+    "materials": ["solid-oak", "brushed-brass"],
+    "colors": ["Темный дуб"],
+    "dimensions": "Ш: 90 см, Г: 42 см, В: 190 см",
+    "description": "Шкаф-витрина для коллекционной посуды или книг. Стенки и полки из закаленного осветленного стекла Optiwhite в раме из дуба дополнены мягкой встроенной диодной подсветкой с сенсорным управлением.",
+    "images": [
+      "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "officer-chair",
+    "title": "Рабочее кресло Director",
+    "category": "Кресла",
+    "collection": "office",
+    "price": "180 000 ₽",
+    "materials": ["aniline-leather", "brushed-brass"],
+    "colors": ["Черная кожа", "Шоколадная кожа"],
+    "dimensions": "Ш: 72 см, Г: 72 см, В: 112-120 см",
+    "description": "Эргономичное рабочее кресло с высокой спинкой и функцией регулировки по высоте и наклону. Обтянуто премиальной кожей, а подлокотники дополнены накладками из массива дуба для максимального комфорта рук.",
+    "images": [
+      "https://images.unsplash.com/photo-1505797149-43b0069ec26b?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1580481072645-022f9a6dbf27?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "liber-bookshelf",
+    "title": "Стеллаж Liber Oak",
+    "category": "Шкафы",
+    "collection": "office",
+    "price": "165 000 ₽",
+    "materials": ["solid-oak", "brushed-brass"],
+    "colors": ["Натуральный дуб", "Темный дуб"],
+    "dimensions": "Ш: 100 см, Г: 35 см, В: 200 см",
+    "description": "Открытый стеллаж со смещенными перегородками, создающими динамичный геометрический рисунок. Полки из массива дуба опираются на тонкие вертикальные латунные стойки.",
+    "images": [
+      "https://images.unsplash.com/photo-1594620302200-9a762244a156?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "focus-desk-lamp",
+    "title": "Настольная лампа Focus",
+    "category": "Светильники",
+    "collection": "office",
+    "price": "42 000 ₽",
+    "materials": ["brushed-brass"],
+    "colors": ["Матовая латунь"],
+    "dimensions": "Ш: 20 см, В: 45 см",
+    "description": "Настольная рабочая лампа с поворотным плафоном-цилиндром. Тяжелое основание исключает опрокидывание, а шлифованная латунь отлично сочетается с кожаной поверхностью стола Monolith.",
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "halo-floor-lamp",
+    "title": "Торшер Halo Floor",
+    "category": "Светильники",
+    "collection": "lighting",
+    "price": "68 000 ₽",
+    "materials": ["brushed-brass", "carrara-marble"],
+    "colors": ["Латунь / Белый мрамор"],
+    "dimensions": "Диаметр плафона: 35 см, В: 165 см",
+    "description": "Скульптурный торшер с основанием из куба белого мрамора и изогнутой дугой из полированной латуни. Плафон-полусфера направляет свет вниз, создавая идеальное световое пятно для чтения в кресле Luna.",
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "umbra-wall-sconce",
+    "title": "Бра Umbra Sconce",
+    "category": "Светильники",
+    "collection": "lighting",
+    "price": "28 000 ₽",
+    "materials": ["brushed-brass"],
+    "colors": ["Латунь", "Матовый черный"],
+    "dimensions": "Ш: 15 см, Г: 12 см, В: 30 см",
+    "description": "Настенный светильник отраженного света. Металлический диск скрывает источник света, отбрасывая мягкий ореол свечения на стену, подчеркивая текстуру штукатурки или обоев.",
+    "images": [
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "luna-pouf",
+    "title": "Пуф Luna Pouf",
+    "category": "Кресла",
+    "collection": "living-room",
+    "price": "48 000 ₽",
+    "materials": ["boucle-fabric"],
+    "colors": ["Кремовый букле", "Серый песок"],
+    "dimensions": "D: 55 см, В: 42 см",
+    "description": "Круглый пуф из букле, созданный как идеальное дополнение к креслу Luna или дивану Serene. Легкий и мобильный, он может использоваться как подставка для ног или дополнительное сиденье.",
+    "images": [
+      "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1580481072645-022f9a6dbf27?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "solas-dresser",
+    "title": "Комод Solas Dresser",
+    "category": "Комоды",
+    "collection": "bedroom",
+    "price": "180 000 ₽",
+    "materials": ["solid-oak", "brushed-brass"],
+    "colors": ["Светлый дуб", "Тонированный дуб"],
+    "dimensions": "Ш: 100 см, Г: 45 см, В: 85 см",
+    "description": "Комод с 4 глубокими ящиками для белья. Фасады выполнены из радиального шпона дуба с горизонтальным рисунком. Ручки и ножки из шлифованной латуни.",
+    "images": [
+      "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "stella-bench",
+    "title": "Банкетка Stella Bench",
+    "category": "Кровати",
+    "collection": "bedroom",
+    "price": "65 000 ₽",
+    "materials": ["boucle-fabric", "solid-oak"],
+    "colors": ["Сливочный", "Овсяный"],
+    "dimensions": "Ш: 140 см, Г: 40 см, В: 45 см",
+    "description": "Прикроватная банкетка в изножье кровати Stella. Обита той же тканью букле и установлена на тонкие изящные ножки из массива дуба.",
+    "images": [
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "eisen-armchair",
+    "title": "Полукресло Eisen",
+    "category": "Кресла",
+    "collection": "dining",
+    "price": "58 000 ₽",
+    "materials": ["aniline-leather", "solid-oak"],
+    "colors": ["Коньячная кожа", "Темная кожа"],
+    "dimensions": "Ш: 58 см, Г: 60 см, В: 80 см",
+    "description": "Комфортное обеденное полукресло с подлокотниками из гнутого шпона дуба. Мягкое кожаное сиденье делает долгие обеды исключительно комфортными.",
+    "images": [
+      "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1501501178453-e91dfc406b7d?auto=format&fit=crop&w=800&q=80"
+    ],
+    "featured": false
+  }
+]
